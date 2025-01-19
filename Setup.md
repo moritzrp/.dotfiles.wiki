@@ -1,5 +1,10 @@
 ## git
 
+### windows
+```powershell
+winget install --id Git.Git -e --source winget
+```
+
 ```bash
 git config --global user.name moritzrp
 git config --global user.email 50995474+moritzrp@users.noreply.github.com
