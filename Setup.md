@@ -40,3 +40,11 @@ mklink /d %userprofile%\AppData\Local\nvim %userprofile%\.dotfiles\config\nvim
 ```powershell
 winget install GlazeWM
 ```
+
+## vscode
+
+### windows
+
+```powershell
+winget install Microsoft.VisualStudioCode --override '/SILENT /mergetasks="!runcode,addcontextmenufiles,addcontextmenufolders"'
+```
