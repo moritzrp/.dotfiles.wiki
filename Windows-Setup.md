@@ -33,6 +33,16 @@ Start-BitsTransfer -Source https://go.dev/dl/go1.23.5.windows-amd64.msi -Destina
 Start-Process $env:USERPROFILE\Downloads\go_installer.msi # UI with user interaction
 ```
 
+## node
+
+```powershell
+winget install Schniz.fnm
+```
+
+```powershell
+fnm install 22 # required the powershell config to be set already
+```
+
 ## nvim
 
 ```powershell
