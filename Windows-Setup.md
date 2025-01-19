@@ -34,11 +34,15 @@ mklink /d %userprofile%\AppData\Local\nvim %userprofile%\.dotfiles\config\nvim
 
 ## vscode
 
+Has UI installer.
+
 ```powershell
 winget install Microsoft.VisualStudioCode --override '/SILENT /mergetasks="!runcode,addcontextmenufiles,addcontextmenufolders"'
 ```
 
 ## python
+
+Has UI installer.
 
 ```powershell
  winget install -e --id Python.Python.3.13
@@ -46,11 +50,15 @@ winget install Microsoft.VisualStudioCode --override '/SILENT /mergetasks="!runc
 
 ## glazewm
 
+Has UI installer.
+
 ```powershell
 winget install GlazeWM
 ```
 
 ## windows terminal
+
+Has UI installer.
 
 ```powershell
 winget install Microsoft.WindowsTerminal
