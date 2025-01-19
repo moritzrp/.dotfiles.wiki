@@ -21,6 +21,11 @@ ssh-keygen -t ed25519 -C "moritzrp@$env:COMPUTERNAME" -f $env:USERPROFILE\.ssh\m
 winget install Neovim.Neovim
 ```
 
+As admin 💩 and cmd:
+```
+mklink /d %userprofile%\AppData\Local\nvim %userprofile%\.dotfiles\config\nvim
+```
+
 ## ripgrep
 
 ### windows
