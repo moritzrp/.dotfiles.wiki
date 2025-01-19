@@ -4,6 +4,8 @@ One thig to keep in mind: `winget` can install a list of packages by just adding
 
 ## ssh
 
+TODO: Copy ssh config from repository.
+
 ```powershell
 mkdir $env:USERPROFILE\.ssh
 ssh-keygen -t ed25519 -C "moritzrp@$env:COMPUTERNAME" -f $env:USERPROFILE\.ssh\moritzrp
