@@ -48,6 +48,15 @@ Has UI installer.
  winget install -e --id Python.Python.3.13
 ```
 
+## go
+
+Has UI installer.
+
+```powershell
+Start-BitsTransfer -Source https://go.dev/dl/go1.23.5.windows-amd64.msi -Destination $env:USERPROFILE\Downloads\go_installer.msi
+Start-Process $env:USERPROFILE\Downloads\go_installer.msi
+```
+
 ## glazewm
 
 Has UI installer.
