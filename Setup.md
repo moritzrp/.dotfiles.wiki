@@ -1,26 +1,28 @@
-## git
+## common
+
+### git
 
 ```bash
 git config --global user.name moritzrp
 git config --global user.email 50995474+moritzrp@users.noreply.github.com
 ```
 
-### windows
+#### windows
 ```powershell
 winget install --id Git.Git -e --source winget
 ```
 
-## ssh
+### ssh
 
-### windows
+#### windows
 
 ```powershell
 mkdir $env:USERPROFILE\.ssh
 ssh-keygen -t ed25519 -C "moritzrp@$env:COMPUTERNAME" -f $env:USERPROFILE\.ssh\moritzrp
 ```
-## nvim
+### nvim
 
-### windows
+#### windows
 
 ```powershell
 winget install Neovim.Neovim
@@ -35,16 +37,18 @@ As admin 💩 and cmd:
 mklink /d %userprofile%\AppData\Local\nvim %userprofile%\.dotfiles\config\nvim
 ```
 
-## glazewm
+### vscode
 
-```powershell
-winget install GlazeWM
-```
-
-## vscode
-
-### windows
+#### windows
 
 ```powershell
 winget install Microsoft.VisualStudioCode --override '/SILENT /mergetasks="!runcode,addcontextmenufiles,addcontextmenufolders"'
+```
+
+## windows only
+
+### glazewm
+
+```powershell
+winget install GlazeWM
 ```
