@@ -27,19 +27,12 @@ winget install Neovim.Neovim
 # dependencies
 winget install zig.zig
 winget install fzf
+winget install BurntSushi.ripgrep.MSVC
 ```
 
 As admin 💩 and cmd:
 ```
 mklink /d %userprofile%\AppData\Local\nvim %userprofile%\.dotfiles\config\nvim
-```
-
-## ripgrep
-
-### windows
-
-```powershell
-winget install BurntSushi.ripgrep.MSVC
 ```
 
 ## glazewm
