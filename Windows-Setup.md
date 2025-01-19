@@ -2,29 +2,29 @@
 
 One thig to keep in mind: `winget` can install a list of packages by just adding more queries to it.
 
-## git
-
-```bash
-git config --global user.name moritzrp
-git config --global user.email 50995474+moritzrp@users.noreply.github.com
-```
-
-```powershell
-winget install --id Git.Git -e --source winget
-```
-
 ## ssh
 
 ```powershell
 mkdir $env:USERPROFILE\.ssh
 ssh-keygen -t ed25519 -C "moritzrp@$env:COMPUTERNAME" -f $env:USERPROFILE\.ssh\moritzrp
 ```
+
+## git
+
+```powershell
+winget install --id Git.Git -e --source winget
+```
+
+```bash
+git config --global user.name moritzrp
+git config --global user.email 50995474+moritzrp@users.noreply.github.com
+```
+
 ## nvim
 
 ```powershell
+winget install zig.zig fzf BurntSushi.ripgrep.MSVC # dependencies
 winget install Neovim.Neovim
-# dependencies
-winget install zig.zig fzf BurntSushi.ripgrep.MSVC
 ```
 
 As admin 💩 and cmd:
