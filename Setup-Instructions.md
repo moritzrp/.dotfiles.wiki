@@ -1,6 +1,13 @@
+## git
+
+```bash
+git config --global user.name moritzrp
+git config --global user.email 50995474+moritzrp@users.noreply.github.com
+```
+
 ## ssh
 
-### Windows
+### windows
 
 ```powershell
 mkdir $env:USERPROFILE\.ssh
@@ -8,7 +15,7 @@ ssh-keygen -t ed25519 -C "moritzrp@$env:COMPUTERNAME" -f $env:USERPROFILE\.ssh\m
 ```
 ## nvim
 
-### Windows
+### windows
 
 ```powershell
 winget install Neovim.Neovim
@@ -16,7 +23,7 @@ winget install Neovim.Neovim
 
 ## ripgrep
 
-### Windows
+### windows
 
 ```powershell
 winget install BurntSushi.ripgrep.MSVC
