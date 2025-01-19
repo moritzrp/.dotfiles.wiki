@@ -19,7 +19,9 @@ ssh-keygen -t ed25519 -C "moritzrp@$env:COMPUTERNAME" -f $env:USERPROFILE\.ssh\m
 
 ```powershell
 winget install Neovim.Neovim
-winget install zig.zig # Needed for compiling some dependencies
+# dependencies
+winget install zig.zig
+winget install fzf
 ```
 
 As admin 💩 and cmd:
