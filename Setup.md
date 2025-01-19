@@ -62,3 +62,9 @@ winget install Microsoft.VisualStudioCode --override '/SILENT /mergetasks="!runc
 ```powershell
 winget install GlazeWM
 ```
+
+### windows terminal
+
+```powershell
+winget install Microsoft.WindowsTerminal
+```
