@@ -45,6 +45,14 @@ mklink /d %userprofile%\AppData\Local\nvim %userprofile%\.dotfiles\config\nvim
 winget install Microsoft.VisualStudioCode --override '/SILENT /mergetasks="!runcode,addcontextmenufiles,addcontextmenufolders"'
 ```
 
+### python
+
+#### windows
+
+```powershell
+ winget install -e --id Python.Python.3.13
+```
+
 ## windows only
 
 ### glazewm
