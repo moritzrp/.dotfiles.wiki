@@ -29,9 +29,7 @@ ssh-keygen -t ed25519 -C "moritzrp@$env:COMPUTERNAME" -f $env:USERPROFILE\.ssh\m
 ```powershell
 winget install Neovim.Neovim
 # dependencies
-winget install zig.zig
-winget install fzf
-winget install BurntSushi.ripgrep.MSVC
+winget install zig.zig fzf BurntSushi.ripgrep.MSVC
 ```
 
 As admin 💩 and cmd:
