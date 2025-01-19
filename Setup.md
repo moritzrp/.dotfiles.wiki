@@ -1,5 +1,7 @@
 ## common
 
+One thig to keep in mind: `winget` can install a list of packages by just adding more queries to it.
+
 ### git
 
 ```bash
