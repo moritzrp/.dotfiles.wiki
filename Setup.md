@@ -37,4 +37,6 @@ mklink /d %userprofile%\AppData\Local\nvim %userprofile%\.dotfiles\config\nvim
 
 ## glazewm
 
-Download latest release from https://github.com/glzr-io/glazewm/releases
+```powershell
+winget install GlazeWM
+```
