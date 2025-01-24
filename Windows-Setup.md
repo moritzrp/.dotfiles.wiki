@@ -57,6 +57,12 @@ As admin 💩 and cmd:
 mklink /d %userprofile%\AppData\Local\nvim %userprofile%\.dotfiles\config\nvim
 ```
 
+## alacritty
+
+https://alacritty.org/
+
+Install via installer.
+
 ## vscode
 
 ```powershell
